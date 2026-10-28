@@ -42,4 +42,28 @@
     <string name="not_configured_title">Server manzili kiritilmagan</string>
     <string name="not_configured_body">Sozlamalarda server manzilini kiriting.</string>
     <string name="webview_missing">Android System WebView ishlamayapti: oʻrnatilmagan yoki yangilanmoqda</string>
+
+    <string name="link_title">Robot ulanishi</string>
+    <string name="link_help">Server robotni shu ilova orqali boshqaradi. Admin panel → Robotlar → «Ulash kodi», kodni shu yerga kiriting.</string>
+    <string name="link_code_hint" translatable="false">ABCD-EFGH</string>
+    <string name="robot_api_hint" translatable="false">127.0.0.1:8090</string>
+    <string name="link_pair">Ulash</string>
+    <string name="link_unpair">Uzish</string>
+    <string name="link_status_off">Ulanmagan</string>
+    <string name="link_status_connecting">Ulanmoqda…</string>
+    <string name="link_status_connected">Ulangan · %1$d ta soʻrov</string>
+    <string name="link_status_refused">Kalit rad etildi: robotni qayta ulang</string>
+    <string name="link_paired">Robot ulandi</string>
+    <string name="link_pair_wrong">Kod notoʻgʻri yoki eskirgan. Admin paneldan yangisini oling.</string>
+    <string name="link_pair_busy">Juda koʻp notoʻgʻri urinish. Birozdan keyin qayta urining.</string>
+    <string name="link_pair_failed">Ulab boʻlmadi: %1$s</string>
+    <string name="link_needs_address">Avval server manzilini kiriting.</string>
+    <string name="robot_api_label">Robot API manzili</string>
+    <string name="robot_api_help">Robotning oʻz API si. Odatda oʻzgartirilmaydi.</string>
+    <string name="robot_api_check">Robotni tekshirish</string>
+    <string name="robot_api_ok">Robot javob berdi: %1$s</string>
+    <string name="robot_api_failed">Robotga ulanib boʻlmadi: %1$s</string>
+    <string name="robot_api_invalid">Manzil notoʻgʻri. Masalan: 127.0.0.1:8090</string>
+    <string name="link_channel">Robot ulanishi</string>
+    <string name="link_notification">Robot server bilan bogʻlangan</string>
 </resources>

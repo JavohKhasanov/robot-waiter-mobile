@@ -38,4 +38,26 @@
     <string name="not_configured_title">Адрес сервера не указан</string>
     <string name="not_configured_body">Укажите адрес сервера в настройках.</string>
     <string name="webview_missing">Android System WebView не работает: не установлен или обновляется</string>
+
+    <string name="link_title">Связь с роботом</string>
+    <string name="link_help">Сервер управляет роботом через это приложение. Админ-панель → Роботы → «Код подключения», введите код здесь.</string>
+    <string name="link_pair">Подключить</string>
+    <string name="link_unpair">Отключить</string>
+    <string name="link_status_off">Не подключено</string>
+    <string name="link_status_connecting">Подключение…</string>
+    <string name="link_status_connected">Подключено · запросов: %1$d</string>
+    <string name="link_status_refused">Ключ отклонён: подключите робота заново</string>
+    <string name="link_paired">Робот подключён</string>
+    <string name="link_pair_wrong">Код неверный или устарел. Получите новый в админ-панели.</string>
+    <string name="link_pair_busy">Слишком много неверных попыток. Попробуйте позже.</string>
+    <string name="link_pair_failed">Не удалось подключить: %1$s</string>
+    <string name="link_needs_address">Сначала укажите адрес сервера.</string>
+    <string name="robot_api_label">Адрес API робота</string>
+    <string name="robot_api_help">Собственный API робота. Обычно не меняется.</string>
+    <string name="robot_api_check">Проверить робота</string>
+    <string name="robot_api_ok">Робот ответил: %1$s</string>
+    <string name="robot_api_failed">Не удалось связаться с роботом: %1$s</string>
+    <string name="robot_api_invalid">Неверный адрес. Например: 127.0.0.1:8090</string>
+    <string name="link_channel">Связь с роботом</string>
+    <string name="link_notification">Робот на связи с сервером</string>
 </resources>

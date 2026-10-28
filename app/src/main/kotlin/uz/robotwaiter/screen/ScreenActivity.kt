@@ -72,6 +72,7 @@ class ScreenActivity : Activity() {
 
         WebView.setWebContentsDebuggingEnabled(applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0)
         watchNetwork()
+        LinkService.start(this)
         if (savedInstanceState == null && shell.address == null) openSettings()
     }
 

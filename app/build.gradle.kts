@@ -22,8 +22,8 @@ android {
         // low: 24 is Android 7.0. The diagnostics screen reports the real one.
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.2.0"
     }
 
     signingConfigs {
@@ -54,7 +54,7 @@ android {
         disable += setOf(
             // Installed by hand on the robot, never through a store.
             "ExpiredTargetSdkVersion", "OldTargetApi", "DataExtractionRules", "MonochromeLauncherIcon",
-            // No androidx on purpose: the shell stays a few hundred lines with no dependencies.
+            // No androidx on purpose: the shell's only dependency is OkHttp.
             "WebViewApiAvailability",
             // The server is on the restaurant LAN over plain HTTP (network_security_config.xml).
             "InsecureBaseConfiguration",
@@ -76,5 +76,7 @@ base {
 }
 
 dependencies {
+    // WebSocket client for the robot link: Android has none built in.
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
     testImplementation("junit:junit:4.13.2")
 }

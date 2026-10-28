@@ -38,4 +38,26 @@
     <string name="not_configured_title">Server address not set</string>
     <string name="not_configured_body">Enter the server address in the settings.</string>
     <string name="webview_missing">Android System WebView is not working: missing or being updated</string>
+
+    <string name="link_title">Robot link</string>
+    <string name="link_help">The server drives the robot through this app. Admin panel → Robots → “Pairing code”, then enter the code here.</string>
+    <string name="link_pair">Pair</string>
+    <string name="link_unpair">Unpair</string>
+    <string name="link_status_off">Not paired</string>
+    <string name="link_status_connecting">Connecting…</string>
+    <string name="link_status_connected">Connected · %1$d calls</string>
+    <string name="link_status_refused">Key refused: pair the robot again</string>
+    <string name="link_paired">Robot paired</string>
+    <string name="link_pair_wrong">Wrong or expired code. Get a new one in the admin panel.</string>
+    <string name="link_pair_busy">Too many wrong codes. Try again in a while.</string>
+    <string name="link_pair_failed">Could not pair: %1$s</string>
+    <string name="link_needs_address">Enter the server address first.</string>
+    <string name="robot_api_label">Robot API address</string>
+    <string name="robot_api_help">The robot’s own API. Usually left as it is.</string>
+    <string name="robot_api_check">Check the robot</string>
+    <string name="robot_api_ok">Robot answered: %1$s</string>
+    <string name="robot_api_failed">Could not reach the robot: %1$s</string>
+    <string name="robot_api_invalid">Invalid address. For example: 127.0.0.1:8090</string>
+    <string name="link_channel">Robot link</string>
+    <string name="link_notification">Robot linked to the server</string>
 </resources>

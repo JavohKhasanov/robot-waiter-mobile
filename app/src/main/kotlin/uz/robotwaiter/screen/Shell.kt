@@ -14,6 +14,20 @@ class Shell(private val context: Context) {
             prefs.edit().putString(KEY_ADDRESS, v?.toString()).apply()
         }
 
+    /** The robot link's key, from pairing; null when not paired. */
+    var linkKey: String?
+        get() = prefs.getString(KEY_LINK, null)
+        set(v) {
+            prefs.edit().putString(KEY_LINK, v).apply()
+        }
+
+    /** Where this app reaches the robot's own API. */
+    var robotApi: String
+        get() = prefs.getString(KEY_ROBOT_API, null) ?: RobotApi.DEFAULT_ADDRESS
+        set(v) {
+            prefs.edit().putString(KEY_ROBOT_API, v).apply()
+        }
+
     /** Whether the screen is the launcher, so it comes back after a reboot. */
     var isHome: Boolean
         get() = context.packageManager.getComponentEnabledSetting(home) == PackageManager.COMPONENT_ENABLED_STATE_ENABLED
@@ -27,5 +41,7 @@ class Shell(private val context: Context) {
 
     private companion object {
         const val KEY_ADDRESS = "address"
+        const val KEY_LINK = "link_key"
+        const val KEY_ROBOT_API = "robot_api"
     }
 }

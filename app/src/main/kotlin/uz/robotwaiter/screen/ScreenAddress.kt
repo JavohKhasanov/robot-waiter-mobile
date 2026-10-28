@@ -10,6 +10,12 @@ import java.net.URI
 class ScreenAddress private constructor(val page: URI) {
     val origin: String = "${page.scheme}://${page.rawAuthority}"
     val health: String = "$origin/api/health"
+
+    /** Where the robot's app trades a pairing code for its key. */
+    val pair: String = "$origin/api/v1/robot-link/pair"
+
+    /** The robot link's WebSocket. */
+    val link: String = "${if (page.scheme.equals("https", ignoreCase = true)) "wss" else "ws"}://${page.rawAuthority}/api/v1/robot-link"
     private val root = page.rawPath
 
     fun allows(url: String): Boolean {
