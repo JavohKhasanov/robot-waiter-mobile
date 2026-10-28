@@ -135,7 +135,6 @@ class ScreenActivity : Activity() {
             Log.e(TAG, "no WebView", e)
             return null
         }
-        w.setBackgroundColor(getColor(R.color.night))
         with(w.settings) {
             javaScriptEnabled = true
             domStorageEnabled = true

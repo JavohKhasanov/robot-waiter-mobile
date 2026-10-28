@@ -78,6 +78,24 @@ launcher.
 
 For each new shell release, raise `versionCode` in `app/build.gradle.kts`.
 
+## Checked on an emulator
+
+Android 14 tablet with WebView (Chrome) 113, 28.10.2026. Each of these was
+checked:
+
+- First start opens the settings, and the server check answers.
+- The guest app opens full screen, and pairing and the table survive a
+  reinstall.
+- Five taps in the corner open the settings.
+- A dead address shows the no-connection screen. The page opens by itself
+  once the server answers.
+- Leaving the app and coming back makes the page refetch the menu and the
+  robot.
+- Killing the renderer rebuilds the page.
+
+That run found that the web app used `AbortSignal.any` (Chrome 116), which
+broke every request on Chrome 113. The fix is in robot-waiter-frontend.
+
 ## Still to check on the robot
 
 - The head unit's Android version and its WebView version, from the
