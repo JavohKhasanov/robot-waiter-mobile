@@ -35,12 +35,14 @@ class ScreenAddress private constructor(val page: URI) {
 
         /**
          * Accepts what a technician types: "192.168.1.20:8080" as well as a
-         * full URL. A bare address opens the guest app.
+         * full URL. A bare address opens the guest app. Without a scheme, an
+         * IP, localhost or *.local is a LAN server on plain HTTP, and a
+         * domain name sits behind TLS.
          */
         fun parse(input: String?): ScreenAddress? {
             var s = input?.trim().orEmpty()
             if (s.isEmpty()) return null
-            if (!s.contains("://")) s = "http://$s"
+            if (!s.contains("://")) s = (if (onLan(s)) "http://" else "https://") + s
             val u = runCatching { URI(s) }.getOrNull() ?: return null
             val scheme = u.scheme?.lowercase()
             if (scheme != "http" && scheme != "https") return null
@@ -48,6 +50,13 @@ class ScreenAddress private constructor(val page: URI) {
             val path = u.rawPath.orEmpty().trimEnd('/').ifEmpty { DEFAULT_PATH }
             val query = u.rawQuery?.let { "?$it" }.orEmpty()
             return runCatching { ScreenAddress(URI("$scheme://${u.rawAuthority}$path$query")) }.getOrNull()
+        }
+
+        private fun onLan(bare: String): Boolean {
+            val hostPort = bare.substringBefore('/').substringBefore('?')
+            if (hostPort.startsWith("[")) return true // IPv6 literal
+            val host = hostPort.substringBefore(':').lowercase()
+            return host == "localhost" || host.endsWith(".local") || Regex("""\d{1,3}(\.\d{1,3}){3}""").matches(host)
         }
 
         private fun port(u: URI) = when {

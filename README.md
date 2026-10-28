@@ -72,7 +72,7 @@ platform 36 at `~/Library/Android/sdk`.
 
 ```sh
 make check      # unit tests and lint, warnings fail
-make debug      # dist/robot-waiter-screen-0.2.0-debug.apk
+make debug      # dist/robot-waiter-screen-0.2.1-debug.apk
 make install    # debug APK onto a phone connected by USB, and open it
 make logs       # the shell's log lines from that phone
 ```
@@ -97,7 +97,7 @@ launcher.
    and `signing.properties`, which are not committed. Android only accepts
    an update signed with the same key. Without the key, the app has to be
    uninstalled first, and that loses its settings and pairing.
-2. Build the signed APK: `make release` writes `dist/robot-waiter-screen-0.2.0.apk`.
+2. Build the signed APK: `make release` writes `dist/robot-waiter-screen-0.2.1.apk`.
 3. Open `http://ROBOT_IP:8080/` and choose "Third-party app". Upload the
    APK and press Install.
 4. Open the app on the robot. Enter the server address and pair the screen.

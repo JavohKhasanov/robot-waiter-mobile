@@ -22,8 +22,8 @@ android {
         // low: 24 is Android 7.0. The diagnostics screen reports the real one.
         minSdk = 24
         targetSdk = 34
-        versionCode = 2
-        versionName = "0.2.0"
+        versionCode = 3
+        versionName = "0.2.1"
     }
 
     signingConfigs {

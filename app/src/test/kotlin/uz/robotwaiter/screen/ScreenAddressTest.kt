@@ -16,6 +16,17 @@ class ScreenAddressTest {
     }
 
     @Test
+    fun bareDomainIsHttps() {
+        val a = ScreenAddress.parse("robot.uzcode.uz")!!
+        assertEquals("https://robot.uzcode.uz/guest", a.toString())
+        assertEquals("wss://robot.uzcode.uz/api/v1/robot-link", a.link)
+        assertEquals("http://10.0.2.2:5173/guest", ScreenAddress.parse("10.0.2.2:5173")!!.toString())
+        assertEquals("http://localhost:8088/guest", ScreenAddress.parse("localhost:8088")!!.toString())
+        assertEquals("http://pos.local/guest", ScreenAddress.parse("pos.local")!!.toString())
+        assertEquals("http://robot.uzcode.uz/guest", ScreenAddress.parse("http://robot.uzcode.uz")!!.toString())
+    }
+
+    @Test
     fun keepsAnExplicitPageAndQuery() {
         assertEquals("https://screen.example/guest?robot=2", ScreenAddress.parse("HTTPS://screen.example/guest/?robot=2")!!.toString())
         assertEquals("http://10.0.0.5/demo", ScreenAddress.parse("http://10.0.0.5/demo#x")!!.toString())
