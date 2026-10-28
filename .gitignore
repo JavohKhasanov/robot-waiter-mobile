@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+dist/
+
+# Release key and its passwords: back them up, never commit them.
+signing.properties
+*.jks
+*.keystore

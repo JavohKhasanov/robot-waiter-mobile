@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Robot screen</string>
+    <string name="settings_title">Screen settings</string>
+
+    <string name="address_label">Server address</string>
+    <string name="address_help">With just an address, the guest page (/guest) opens. The server runs on another computer, so 127.0.0.1 will not work.</string>
+    <string name="address_invalid">Invalid address. For example: 192.168.1.20:8088</string>
+    <string name="save_open">Save and open</string>
+    <string name="check">Check</string>
+    <string name="checking">Checking…</string>
+    <string name="probe_ok">Server answered: %1$d ms, database: %2$s</string>
+    <string name="probe_http">Server returned HTTP %1$d (%2$d ms), database: %3$s</string>
+    <string name="probe_failed">Could not connect: %1$s</string>
+
+    <string name="home_label">Use as the home screen</string>
+    <string name="home_help">On the robot, switch this on so the screen opens by itself after a reboot. Leave it off on a test phone.</string>
+
+    <string name="diagnostics">Diagnostics</string>
+    <string name="diag_page">Page to open</string>
+    <string name="diag_app">App</string>
+    <string name="diag_device">Device</string>
+    <string name="diag_engine">Chrome engine</string>
+    <string name="diag_screen">Screen</string>
+    <string name="diag_network">Network address</string>
+    <string name="engine_ok">%1$d, good</string>
+    <string name="engine_old">%1$d, too old: needs at least %2$d. Until Android System WebView is updated the page will render broken.</string>
+    <string name="unknown">unknown</string>
+    <string name="not_set">not set</string>
+    <string name="back_to_screen">Back to the screen</string>
+
+    <string name="offline_title">No connection to the server</string>
+    <string name="offline_body">The screen could not reach the server. Check the Wi-Fi and that the server is running.</string>
+    <string name="offline_retry_in">Retrying in %1$d s</string>
+    <string name="offline_connecting">Connecting…</string>
+    <string name="retry_now">Retry now</string>
+    <string name="open_settings">Settings</string>
+    <string name="not_configured_title">Server address not set</string>
+    <string name="not_configured_body">Enter the server address in the settings.</string>
+    <string name="webview_missing">Android System WebView is not working: missing or being updated</string>
+</resources>

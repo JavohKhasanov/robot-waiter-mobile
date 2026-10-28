@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uzbek is the default: the robot's system language may be English or Chinese. -->
+<resources>
+    <string name="app_name">Robot ekrani</string>
+    <string name="settings_title">Ekran sozlamalari</string>
+
+    <string name="address_label">Server manzili</string>
+    <string name="address_hint" translatable="false">192.168.1.20:8088</string>
+    <string name="address_help">Faqat manzil yozilsa, mehmon sahifasi (/guest) ochiladi. Server boshqa kompyuterda turadi, shuning uchun 127.0.0.1 ishlamaydi.</string>
+    <string name="address_invalid">Manzil notoʻgʻri. Masalan: 192.168.1.20:8088</string>
+    <string name="save_open">Saqlash va ochish</string>
+    <string name="check">Tekshirish</string>
+    <string name="checking">Tekshirilmoqda…</string>
+    <string name="probe_ok">Server javob berdi: %1$d ms, baza: %2$s</string>
+    <string name="probe_http">Server HTTP %1$d qaytardi (%2$d ms), baza: %3$s</string>
+    <string name="probe_failed">Ulanib boʻlmadi: %1$s</string>
+
+    <string name="home_label">Bosh ekran sifatida ishlatish</string>
+    <string name="home_help">Robotda yoqing: robot qayta yonganda ekran oʻzi ochiladi. Sinov telefonida oʻchiq qoldiring.</string>
+
+    <string name="diagnostics">Diagnostika</string>
+    <string name="diag_page">Ochiladigan sahifa</string>
+    <string name="diag_app">Ilova</string>
+    <string name="diag_android" translatable="false">Android</string>
+    <string name="diag_device">Qurilma</string>
+    <string name="diag_webview" translatable="false">WebView</string>
+    <string name="diag_engine">Chrome dvigateli</string>
+    <string name="diag_screen">Ekran</string>
+    <string name="diag_network">Tarmoq manzili</string>
+    <string name="engine_ok">%1$d, yetarli</string>
+    <string name="engine_old">%1$d, eski: kamida %2$d kerak. Android System WebView yangilanmasa, sahifa buzilib koʻrinadi.</string>
+    <string name="unknown">aniqlanmadi</string>
+    <string name="not_set">kiritilmagan</string>
+    <string name="back_to_screen">Ekranga qaytish</string>
+
+    <string name="offline_title">Server bilan aloqa yoʻq</string>
+    <string name="offline_body">Ekran serverga ulana olmadi. Wi-Fi va server ishlayotganini tekshiring.</string>
+    <string name="offline_retry_in">%1$d soniyadan keyin qayta urinadi</string>
+    <string name="offline_connecting">Ulanmoqda…</string>
+    <string name="retry_now">Hozir urinish</string>
+    <string name="open_settings">Sozlamalar</string>
+    <string name="not_configured_title">Server manzili kiritilmagan</string>
+    <string name="not_configured_body">Sozlamalarda server manzilini kiriting.</string>
+    <string name="webview_missing">Android System WebView ishlamayapti: oʻrnatilmagan yoki yangilanmoqda</string>
+</resources>

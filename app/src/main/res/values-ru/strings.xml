@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Экран робота</string>
+    <string name="settings_title">Настройки экрана</string>
+
+    <string name="address_label">Адрес сервера</string>
+    <string name="address_help">Если указан только адрес, откроется страница гостя (/guest). Сервер работает на другом компьютере, поэтому 127.0.0.1 не подойдёт.</string>
+    <string name="address_invalid">Неверный адрес. Например: 192.168.1.20:8088</string>
+    <string name="save_open">Сохранить и открыть</string>
+    <string name="check">Проверить</string>
+    <string name="checking">Проверяем…</string>
+    <string name="probe_ok">Сервер ответил: %1$d мс, база: %2$s</string>
+    <string name="probe_http">Сервер вернул HTTP %1$d (%2$d мс), база: %3$s</string>
+    <string name="probe_failed">Не удалось подключиться: %1$s</string>
+
+    <string name="home_label">Использовать как главный экран</string>
+    <string name="home_help">Включите на роботе: после перезагрузки экран откроется сам. На тестовом телефоне оставьте выключенным.</string>
+
+    <string name="diagnostics">Диагностика</string>
+    <string name="diag_page">Открываемая страница</string>
+    <string name="diag_app">Приложение</string>
+    <string name="diag_device">Устройство</string>
+    <string name="diag_engine">Движок Chrome</string>
+    <string name="diag_screen">Экран</string>
+    <string name="diag_network">Сетевой адрес</string>
+    <string name="engine_ok">%1$d, достаточно</string>
+    <string name="engine_old">%1$d, устарел: нужен минимум %2$d. Без обновления Android System WebView страница будет отображаться с ошибками.</string>
+    <string name="unknown">не определено</string>
+    <string name="not_set">не указан</string>
+    <string name="back_to_screen">Вернуться к экрану</string>
+
+    <string name="offline_title">Нет связи с сервером</string>
+    <string name="offline_body">Экран не смог подключиться к серверу. Проверьте Wi-Fi и что сервер запущен.</string>
+    <string name="offline_retry_in">Повтор через %1$d с</string>
+    <string name="offline_connecting">Подключение…</string>
+    <string name="retry_now">Повторить сейчас</string>
+    <string name="open_settings">Настройки</string>
+    <string name="not_configured_title">Адрес сервера не указан</string>
+    <string name="not_configured_body">Укажите адрес сервера в настройках.</string>
+    <string name="webview_missing">Android System WebView не работает: не установлен или обновляется</string>
+</resources>
