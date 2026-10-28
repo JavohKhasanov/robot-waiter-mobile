@@ -1,0 +1,25 @@
+# Tests, lint and a debug APK on every push and pull request. The APK is
+# kept as a build artifact for a test phone; robots get a signed release
+# build made locally (make release), since the key never leaves the Mac.
+name: CI
+on:
+  push:
+    branches: [main, "feat/**"]
+  pull_request:
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+      - run: ./gradlew --console=plain testDebugUnitTest lintDebug assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: robot-waiter-screen-debug
+          path: app/build/outputs/apk/debug/*.apk
